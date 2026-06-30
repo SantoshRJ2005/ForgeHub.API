@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="ForeHub.Infrastructure/ForgeHub.Infrastructure.csproj" />
+  <Project Path="ForgeHub.API/ForgeHub.API.csproj" />
+  <Project Path="ForgeHub.Application/ForgeHub.Application.csproj" />
+  <Project Path="ForgeHub.Domain/ForgeHub.Domain.csproj" />
+</Solution>
